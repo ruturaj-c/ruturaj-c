@@ -96,7 +96,7 @@ if (isset($_POST['update_profile'])) {
     <div class="booking-container" style="margin-top: 20px;">
         <div class="booking-header">
             <h2><i class="fa-solid fa-user-gear"></i> Update My Profile</h2>
-            <p>Manage your account settings, contact information, and security password.</p>
+            <p>Manage your account Details, contact information, and security password.</p>
         </div>
 
         <?php if (!empty($success_msg)): ?>
